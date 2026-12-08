@@ -154,11 +154,17 @@
 - Проверка наличия обязательных полей (`userId`, `id`, `title`, `body`).
 - Проверка типов данных (`id` — число, `title` — строка и т.д.).
 
+<img width="2541" height="1152" alt="Снимок экрана 2026-12-09 010651" src="https://github.com/user-attachments/assets/f8377bbc-38b5-4679-b3a1-033fff4b9ac6" />
+
+
 ### 2. Негативная проверка (GET /posts/999999)
 - Проверка статус-кода `404 Not Found`.
 - Проверка, что тело ответа — пустой объект (согласно контракту API).
 
 *(Коллекция экспортирована в файл `Yamaguchi_API_Tests.postman_collection.json`).*
+
+<img width="2542" height="1086" alt="Снимок экрана 2026-12-09 010708" src="https://github.com/user-attachments/assets/d5eb3a16-ee5e-4df9-b48a-de5becb6290b" />
+
 
 ---
 
